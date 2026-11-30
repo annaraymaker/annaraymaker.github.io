@@ -173,6 +173,68 @@ h2 {
   margin-top: 0.5rem;
 }
 
+/* Click-to-enlarge talk photos */
+
+.talk-photo {
+  display: block;
+  width: 100%;
+  cursor: zoom-in;
+  border-radius: 0.5rem;
+}
+
+.talk-photo .talk-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.talk-photo:hover .talk-image {
+  filter: brightness(0.94);
+}
+
+.talk-photo:focus-visible,
+.talk-photo-viewer button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 4px;
+}
+
+.talk-photo-viewer {
+  max-width: 96vw;
+  max-height: 96vh;
+  padding: 3rem 1rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #111827;
+  color: white;
+}
+
+.talk-photo-viewer::backdrop {
+  background: rgb(0 0 0 / 0.85);
+}
+
+.talk-photo-viewer img {
+  display: block;
+  max-width: 88vw;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  margin: auto;
+}
+
+.talk-photo-viewer button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  background: white;
+  color: #111827;
+  border: 0;
+  border-radius: 0.25rem;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+  font: inherit;
+}
+
 /* Footer */
 
 .site-footer {
